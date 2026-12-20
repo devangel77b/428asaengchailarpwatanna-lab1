@@ -1,0 +1,25 @@
+We have reviewed our recent work and made revisions based on the comments provided by the individuals who reviewed it. These are the changes we incorporated: 
+
+Line 1: Reviewer 1 noted that the article was very neatly organized and the information was placed in its correct locations. He added that the diagrams helped him understand the goal and conclusion of the article. 
+
+We agree with the reviewer and appreciate his feedback. We did not change anything about the article. 
+
+Line 2: Reviewer 2 commented that our article was overall well written and explained very well in terms of organizing our results and experiments. However, they noted that the experimental errors could have been exemplified more and that we could have explained how they could have affected our results. 
+
+We learned that our data did not incorporate any experimental errors, so we included the weight of the error and the significance of how they affected our data. 
+
+Line 3: Reviewer 3 had many minor concerns regarding our diction and syntax. Overall, they mentioned that our paper was well written and concise, but seemed redundant at many points. 
+
+The reviewer had concerns about our repeated use of the word “optimal” in line 24, so we incorporated words such as ideal (the reviewer’s suggestion). Throughout lines 26 and 27, the reviewer mentioned our redundancy between the two concepts and how they also sound disconnected. We changed the format of how we worded the sentence and added a sentence to show how both influenced our results in different ways. On line 28, we showed the importance of an ideal 45-degree setting. Lastly, we included the standard deviation value and provided a reason why the value we got was too “low”.
+
+Line 4: Reviewer 4 had concerns about grammatical errors. They said the article was very well written and organized. However, the reviewer conveyed the point that our introduction did not mention any distinguishable question or testable hypothesis. They also noted that our lab was 0% AI-generated and that it would be a useful human report on kinematics. 
+
+Regarding grammatical errors, we reviewed our work and corrected many grammatical issues throughout the text. Additionally, we incorporated a question/testable hypothesis in the introduction. 
+
+Line 5: Reviewer 5 repeated several errors that previous reviewers identified. 
+
+We did not change any aspects of our experiment/lab since we already had these revisions from before. 
+
+Line 6: Reviewer 6 had many problems with our titles throughout our experimental data, figures, and sections. 
+
+We disagree with the reviewer; however, we attempted to change the titles into something more formal. 

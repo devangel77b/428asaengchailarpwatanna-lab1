@@ -1,0 +1,282 @@
+﻿%\documentclass[reprint,amsmath,amssymb,aps,twoside]{revtex4-2} % for editor use only
+
+
+% For initial submission use these lines
+\documentclass[amsmath,amssymb,aps,endfloats,linenumbers]{revtex4-2}
+
+
+
+
+
+
+% DO NOT CHANGE THINGS BELOW HERE
+\usepackage{geometry}
+\geometry{letterpaper, margin=1in}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{dcolumn}
+\usepackage{bm}
+\usepackage{siunitx}
+%\usepackage{tikz,pgfplots}
+\sisetup{separate-uncertainty=true, multi-part-units=single}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\usepackage{cleveref}
+\crefname{equation}{}{}
+\crefname{figure}{Fig.}{Figs.}
+\crefname{table}{Table}{Tables}
+\usepackage{svg}
+\svgpath{{./figures}}
+\makeatletter
+\def\blfootnote{\xdef\@thefnmark{}\@footnotetext}
+\makeatother
+
+
+
+
+
+
+
+
+% set PDF metadata
+% AUTHORS EDIT THIS PART
+\hypersetup{%
+pdftitle={Marble Shooting Lab}, % full title here
+pdfauthor={Abhay Attarde, Andrew Saengchailarpwattana, Sohamm Joglekar, Aidan Spezio, Evan Goldberg}, % full author list here
+}
+
+
+
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[RE,RO]{J S\&E \textbf{2}, xx--xx (2026)} % FOR EDITOR ONLY
+\fancyhead[LO]{Attarde, Saengchailarpwattana, Joglekar, Spezio, Goldberg} % if many authors
+%\fancyhead[LO]{} % if short enough to list all authors
+\fancyhead[LE]{Marble Shooting for Determining position functions} % full or short title depending on what fits
+%\fancyhead[LE}{Marble Shooting for Determining position functions} % might be too long
+%\fancyhead[LE]{Marble Shooting} % might be a short version of the title that fits
+\fancyfoot[C]{\thepage}
+\fancypagestyle{mytitlepage}{
+\fancyhf{}
+\fancyhead[C]{Journal of Science \& Engineering \textbf{2}, xx--xx (2026)} % FOR EDITOR ONLY
+\fancyfoot[C]{\thepage}
+\fancyfoot[L]{\scriptsize\copyright\ 2026 J S\&E \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC-BY-NC 4.0}}
+}
+
+
+
+
+\begin{document}
+%\setcounter{page}{1} % FOR EDITOR USE ONLY
+%\linenumbers % FOR EDITOR USE ONLY
+
+
+% AUTHORS EDIT THIS PART
+\title{Relationship between Angle and Projectile Range through Marble Shooting}
+\author{Andrew Saengchailarpwattana}
+\altaffiliation{Manalapan High School} % use for non S&E authors
+\author{Aidan Spezio}
+\author{Abhay Attarde}
+\author{Evan Goldberg}
+\author{Sohamm Joglekar}
+\email[Contact author: ]{428asaengchailarp@frhsd.com, 427aspezio@frhsd.com, 428sjoglekar@frhsd.com, 427egoldberg@frhsd.com, 428aattarde@frhsd.com} % use FRHSD address
+% For S&E authors
+\affiliation{Science \& Engineering Magnet Program, \href{https://manalapan.frhsd.com/}{Manalapan High School}, Englishtown, NJ 07726 USA}
+%\date{\today}
+\received{13 May 2026} % FOR EDITOR USE ONLY
+%\revised[revised~]{13 May 2026} % FOR EDITOR USE ONLY
+\accepted[accepted~]{13 May 2026} % FOR EDITOR USE ONLY
+\published[published~]{13 May 2026} % FOR EDITOR USE ONLY
+
+
+
+
+
+
+% AUTHORS PUT YOUR MANUSCRIPT IN BELOW HERE
+\begin{abstract}
+In this lab, we shoot marbles at different angles to determine the horizontal distance the marble travels, the maximum range, and the relationship between angle and range. Nicolo Tartaglia proposed that 45 degrees gives a projectile its maximum horizontal range \cite{tartaglia1537}. When Galileo derived the basics of kinematics, the world entered a new era of physics, proposing that projectiles travel in a parabolic path \cite{galileo1638}.  Lastly, Isaac Newton built on these ideas, deriving the equations of motion and calculus as well \cite{newton1687}. An analysis of our results shows that deviations in our setup caused our experiment to not match Tartaglia’s theory. More specifically, the greatest mean range was 1.423 m at 30°, and a horizontal range regression estimated a maximum range of approximately 1.44 m at 28.714°. Because our launcher was not at the same height as the landing spot, our experiment shows that the angle for maximum range can be below 45° under these conditions. The projectile also traveled along a parabolic path. 
+
+
+%\vspace{1em} % Add space before DOI
+%\noindent DOI: \href{https://doi.org/10.64804/xxxxxx}{10.64808/xxxxxx}
+\end{abstract}
+
+
+% For revtex format this will not print on the article page but will be used in setting 
+% the journal metadata so include keywords. Lowercase unless they are acronyms or proper nouns
+% and pick keywords that will actually help people find your work properly. 
+\keywords{kinematics, pop, time series}
+
+
+\maketitle\thispagestyle{mytitlepage}
+\blfootnote{\\\emph{Published by the Journal of Science \& Engineering under the terms of the \href{https://creativecommons.org/licenses/by-nc/4.0/}{Creative Commons Attribution-NonCommercial 4.0 International} license. Further distribution of this work must maintain attribution to the author(s) and the published article's title, journal citation, and DOI.}}
+
+
+%The current column width is \the\columnwidth
+
+
+\section{Introduction}
+During the Scientific Revolution, scientists began developing new ways to understand how objects move. Tartaglia proposed that a 45° launch angle gives the most optimal range \cite{tartaglia1537}. Galileo advanced the study of motion by proposing that horizontal and vertical motion were independent and combined to follow a parabolic trajectory; he also discovered the basic kinematic equations \cite{galileo1638}. Lastly, Newton contributed to the laws of force and gravity \cite{newton1687}. These ideas helped lay the foundation for the equations used today to describe projectile motion. Understanding how objects move through the air under gravity is one of the most fundamental concepts in physics. In essence, when air resistance is ignored, an object launched into the air follows a predictable parabolic path determined by its initial speed and launch angle.
+
+
+To analyze this motion mathematically, we consider the projectile’s velocity as two separate equations: one for vertical motion (y) and one for horizontal motion (x). Once the ball leaves the launcher, no forces act in the horizontal direction since we ignore air resistance, and the only force acting in the vertical direction is gravity, providing a downward acceleration of  \cite{tipler2004}.
+
+
+Using basic kinematic equations, we can write expressions for the horizontal and vertical positions of the projectile over time \cite{tipler2004}:
+
+
+\begin{equation}
+x(t) = (v_0 \cos\theta)t,
+\label{eq:x_pos}
+\end{equation}
+
+
+\begin{equation}
+y(t) = h_0 + (v_0 \sin\theta)t - \frac{1}{2}gt^2.
+\label{eq:y_pos}
+\end{equation}
+
+
+By setting the vertical position equal to zero, we can solve for the total time the ball stays in the air \cite{tipler2004}:
+
+
+\begin{equation}
+t = \frac{v_0 \sin\theta + \sqrt{(v_0 \sin\theta)^2 + 2gh}}{g}.
+\label{eq:flight_time}
+\end{equation}
+
+
+Plugging  into the horizontal position equation gives the general range equation for elevated launch \cite{tipler2004}:
+
+
+
+
+\begin{equation}
+R = v_0 \cos\theta \left( \frac{v_0 \sin\theta + \sqrt{(v_0 \sin\theta)^2 + 2gh}}{g} \right).
+\label{eq:range}
+\end{equation}
+
+
+Changing the launch angle affects the projectile's horizontal distance by changing the horizontal component of the initial velocity and the time the projectile stays in the air. An optimized combination of these two variables yields the optimal angle for the farthest horizontal distance traveled by the projectile. 
+
+
+In this experiment, we test how the launch angle affects how far a marble travels. We launch the marble at different angles and measure the distance it travels. We expect the marble to travel the farthest at an angle below 45° because the launcher is above the ground.
+
+
+
+
+
+
+\section{Materials}
+
+
+Our materials include the PASCO ME-6825 MINI Launcher, a 16 mm O.D. stainless steel marble, a sheet of carbon paper, A4 printer paper, a c-clamp, and a meter stick. 
+
+
+\section{Methods}
+We investigated how the launch angle affected the marble’s range. To do this, we measured the distance the launcher shot the marble versus the launcher angle relative to the table at 0 degrees (our x-axis). We tested 13 launch angles between 0° and 90°, increasing the angle by 7.5° each time. At each angle, we completed five trials to make our results more reliable.
+
+
+First, to set up the cannon, we placed it on the edge of a table and held it in place with a C-clamp. To estimate where the marble would land, we shot it twice (or more, if necessary) and then placed carbon paper, which is on top of A4 printer paper, around where it landed. We shot the marble five times consecutively by pushing it in until the launcher clicked once, without checking the paper between launches; then we recorded the distance marked by the carbon paper at that angle for efficiency. We measured the height with a meter stick and the distance with two meter sticks, starting from where we measured the cannon's height. After completing this process for one angle, we changed to the next angle and repeated it to get all of our results. In total, we measured five launch distances at thirteen different angles (including zero degrees) for a total of 65 launches.
+
+
+
+
+Finally, after getting the 5 trials for each angle, for each angle, we took the 5 trials and averaged them out together to get a definite horizontal range, plotted it on an xy graph, where x is the angle in degrees and y is the horizontal distance achieved in meters. From there, we used DESMOS to calculate a regression comparing the angle trajectory to the horizontal range achieved.
+
+
+Figure 2’s regression for range (found by Desmos) holds the equation $y=2.836\cos\theta(\frac{2.836\sin\theta+\sqrt{(2.836\sin\theta)^2+2gh)}}{g}$, where \theta is the trajectory angle of the marble, and y is the horizontal range achieved, and $g=9.81 m/s^2$ and $h=0.775 m$. We got this data by getting the measurements, putting it into Google Sheets, getting the mean distance for each angle value, then graphing those values on a table on Desmos. 
+        
+\section{Results}
+The experimental results demonstrate that the horizontal distance peaks at a launch angle of 30.0° with a maximum mean distance of 1.423 m, closely followed by 37.5° at 1.419 m. Starting from a baseline of 0.966 m at 0°, the measured distance steadily increases to a peak of 30.0° before declining to 1.274 m at 45° to 0 m at 90°. After analyzing our graph and making a prediction line through points, we estimated the maximum range capable of being traveled as 1.44 m at an angle of 28.714° using a regression that calculates range based on equation 4. We did this by looking at the maximum value of our regression and seeing which angle produced that value. These conclusions can be reached by Table 1 and Figure 1. Table 1 shows the trials and their ranges along with their respective angles and heights. Then, for each angle, we took the averages of the 5 trials per angle; the results can be shown via Figure 1, where the x-axis shows the angle at which the marble is shot at, and the y-axis shows the horizontal distance achieved. Figure 2 introduces a regression that estimates the horizontal range achieved in order to match our observed averages with our angles. 
+        
+
+
+% Forces "Table 1" to appear on its own line above the table title
+\captionsetup[table]{
+  labelsep=newline,
+  justification=centering,
+  singlelinecheck=false
+}
+
+
+
+
+\vspace*{\fill}
+\begin{center} \captionof{table}{Experimental Data, Calculated Averages, and Standard Deviations} \label{tab:lab_data} \vspace{0.5em} \small \begin{tabular}{ccccccccc} \toprule \textbf{Angle ($^\circ$)} & \textbf{Height (m)} & \textbf{Trial 1 (m)} & \textbf{Trial 2 (m)} & \textbf{Trial 3 (m)} & \textbf{Trial 4 (m)} & \textbf{Trial 5 (m)} & \textbf{Mean (m)} & \textbf{Std. Dev. (m)} \\ \midrule 0 & 0.775 & 0.950 & 0.960 & 0.960 & 0.970 & 0.990 & 0.966 & 0.0152 \\ 7.5 & 0.795 & 1.310 & 1.320 & 1.320 & 1.330 & 1.330 & 1.322 & 0.00837 \\ 15 & 0.815 & 1.370 & 1.375 & 1.380 & 1.385 & 1.385 & 1.379 & 0.00652 \\ 22.5 & 0.830 & 1.385 & 1.395 & 1.400 & 1.405 & 1.410 & 1.399 & 0.00962 \\ 30 & 0.840 & 1.405 & 1.410 & 1.425 & 1.435 & 1.440 & 1.423 & 0.0152 \\ 37.5 & 0.850 & 1.400 & 1.410 & 1.420 & 1.430 & 1.435 & 1.419 & 0.0143 \\ 45 & 0.855 & 1.265 & 1.270 & 1.275 & 1.280 & 1.280 & 1.274 & 0.00652 \\ 52.5 & 0.863 & 1.135 & 1.140 & 1.155 & 1.165 & 1.170 & 1.153 & 0.0152 \\ 60 & 0.870 & 1.000 & 1.000 & 1.000 & 1.010 & 1.010 & 1.004 & 0.00548 \\ 67.5 & 0.880 & 0.740 & 0.745 & 0.750 & 0.755 & 0.760 & 0.750 & 0.00791 \\ 75 & 0.880 & 0.540 & 0.545 & 0.545 & 0.550 & 0.550 & 0.546 & 0.00418 \\ 82.5 & 0.885 & 0.285 & 0.290 & 0.290 & 0.295 & 0.295 & 0.291 & 0.00418 \\ 90 & 0.887 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\ \bottomrule \end{tabular} \end{center}
+\vspace*{\fill}
+\begin{figure}[htbp]
+    \centering
+    \caption{Range (m) vs Angle ($^\circ$)}
+    \includegraphics[width=\linewidth]{Angle vs Trial Distance.png}
+    \label{fig:placeholder}
+\end{figure}
+\begin{figure}
+    \centering
+    \caption{Angle vs Mean Range Regression}
+    \includegraphics[width=0.65\linewidth]{desmos-graph (3).png}
+    \label{fig:placeholder}
+\end{figure}
+
+
+The raw data is also tabularly shown at \url{https://docs.google.com/spreadsheets/d/1DxlRt9P-SViYHEal0PGChRwQaAGDgWpTpSJe1-eCDWs/edit?usp=sharing}
+
+
+Using a Shapiro-Wilk Test on the average horizontal ranges residuals reveals a W statistic value of 0.9106. Using the null hypothesis that the values are normally distributed, a significance level of 0.05, and a sample size of 13 (each sample corresponds to one angle trajectory), we obtain a p value of 0.1869, which is higher than 0.05, so we fail to reject the null hypothesis, further exemplifying the accuracy of the regression model. The test supports the regression model as it indicates no significant discrepancies from normally distributed errors. It indicates that the residuals are normally distributed to some extent, exemplifying its reliability.
+
+
+\section{Discussion}
+
+
+The results from the figure 1 and figure 2 match the expected results for projectile motion when the launch height is not zero. Tartaglia’s claim states that the maximum horizontal range will result from a launch angle of 45° \cite{tipler2004}. Since the cannon was placed on a table that was not level with the floor, our results naturally differ from Tartaglia’s claim that the maximum angle is 45° when the launch and landing heights are the same. In fact, we found that our maximum range of 1.423 meters was achieved at a launch angle of 30°. Another factor of the deviation from the maximum theory of 45° yielding the most range is that each angle changes the height of the cannon from the floor. The height of our cannon ranged from 0.775 m to 0.887 m. This extra release height provides additional flight time, shifting the experimental maximum range angle down to approximately 30°.
+
+
+Our data supported Galileo’s claim that projectiles travel in a parabolic path and that horizontal and vertical motion can be treated independently when analyzing the entire motion of the projectile. 
+
+
+Kinematic principles help explain why the angle that produced the largest horizontal range changed from 45°. Launching the marble from a height other than zero increases the time it takes to land because gravity acts over a longer vertical distance. The horizontal range depends on both the horizontal component of velocity, , and the time in air \cite{tipler2004}. When the angle is below 45°, the horizontal component of velocity increases but the vertical component () decreases. Therefore, maximum range occurs when the horizontal displacement is maximized and depends on these components.
+
+
+Finally, we calculated a low standard deviation across all 5 trials. This means that the experiment is repeatable. The remaining discrepancies between Tartaglia’s theory and the observed data could be due to minor factors such as differences in launches or measurement errors. 
+
+
+\section{Acknowledgements}
+We thank the Science & Engineering Program at Manalapan High School for allowing us to conduct our scientific experiment. All group members, Joglekar, Saengchailarpwattana, Spezio, Attarde, and Goldberg, contributed equally to the lab report, each doing different sections: Spezio worked on the abstract and introduction; Joglekar worked on the introduction and references; Attarde worked on the equations and graphs; Saengchailarpwattana worked on the methods and materials and results; and Goldberg worked on the results and the discussion. All group members worked together on gathering the data and the wet-lab part of the experiment. 
+
+
+%References
+\begin{thebibliography}{9}
+
+
+\bibitem{tipler2004}
+P.~A. Tipler and G.~Mosca, \emph{Physics for Scientists and Engineers}, 5th~ed. W.~H. Freeman, 2004.
+
+
+\bibitem{tartaglia1537}
+N. -Tartaglia, \emph{Nova Scientia}, Stephano da Sabio, Venice, 1537. 
+
+
+\bibitem{galileo1638}
+G. -Galileo, \emph{Two New Sciences}, Elzevir, Florence, 1638. 
+
+
+\bibitem{newton1687}
+I. -Newton, \emph{Mathematical Principles of Natural Philosophy}, Motte, London, 1687.
+
+
+
+
+\end{thebibliography}
+
+
+
+
+
+
+
+
+\end{document}
