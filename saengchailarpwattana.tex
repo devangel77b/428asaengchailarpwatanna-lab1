@@ -83,7 +83,7 @@ pdfauthor={Abhay Attarde, Andrew Saengchailarpwattana, Sohamm Joglekar, Aidan Sp
 
 % AUTHORS PUT YOUR MANUSCRIPT IN BELOW HERE
 \begin{abstract}
-In this lab, we shoot marbles at different angles to determine the horizontal distance the marble travels, the maximum range, and the relationship between angle and range. Nicol\`{o} Tartaglia proposed that \ang{45} gives a projectile its maximum horizontal range \cite{tartaglia1537}. When Galileo derived the basics of kinematics, the world entered a new era of physics, proposing that projectiles travel in a parabolic path \cite{galileo1638}.  Lastly, Isaac Newton built on these ideas, deriving the equations of motion and calculus as well \cite{newton1687}. An analysis of our results shows that deviations in our setup caused our experiment to not match Tartaglia’s theory. More specifically, the greatest mean range was \qty{1.423}{\meter} at \ang{30}, and a horizontal range regression estimated a maximum range of approximately \qty{1.44}{\meter} at \ang{28.714}. Because our launcher was not at the same height as the landing spot, our experiment shows that the angle for maximum range can be below \ang{45} under these conditions. The projectile also traveled along a parabolic path. 
+In this lab, we shoot marbles at different angles to determine the horizontal distance the marble travels, the maximum range, and the relationship between angle and range. Nicol\`{o} Tartaglia proposed that \ang{45} gives a projectile its maximum horizontal range \cite{tartaglia1537nova}. When Galileo derived the basics of kinematics, the world entered a new era of physics, proposing that projectiles travel in a parabolic path \cite{galilei1638discorsi}.  Lastly, Isaac Newton built on these ideas, deriving the equations of motion and calculus as well \cite{newton1687principia}. An analysis of our results shows that deviations in our setup caused our experiment to not match Tartaglia’s theory. More specifically, the greatest mean range was \qty{1.423}{\meter} at \ang{30}, and a horizontal range regression estimated a maximum range of approximately \qty{1.44}{\meter} at \ang{28.714}. Because our launcher was not at the same height as the landing spot, our experiment shows that the angle for maximum range can be below \ang{45} under these conditions. The projectile also traveled along a parabolic path. 
 
 %\vspace{1em} % Add space before DOI
 %\noindent DOI: \href{https://doi.org/10.64804/xxxxxx}{10.64808/xxxxxx}
@@ -106,11 +106,11 @@ In this lab, we shoot marbles at different angles to determine the horizontal di
 
 
 \section{Introduction}
-During the Scientific Revolution, scientists began developing new ways to understand how objects move. Tartaglia proposed that a \ang{45} launch angle gives the most optimal range \cite{tartaglia1537}. Galileo advanced the study of motion by proposing that horizontal and vertical motion were independent and combined to follow a parabolic trajectory; he also discovered the basic kinematic equations \cite{galileo1638}. Lastly, Newton contributed to the laws of force and gravity \cite{newton1687}. These ideas helped lay the foundation for the equations used today to describe projectile motion. Understanding how objects move through the air under gravity is one of the most fundamental concepts in physics. In essence, when air resistance is ignored, an object launched into the air follows a predictable parabolic path determined by its initial speed and launch angle.
+During the Scientific Revolution, scientists began developing new ways to understand how objects move. Tartaglia proposed that a \ang{45} launch angle gives the most optimal range \cite{tartaglia1537nova}. Galileo advanced the study of motion by proposing that horizontal and vertical motion were independent and combined to follow a parabolic trajectory; he also discovered the basic kinematic equations \cite{galilei1638discorsi}. Lastly, Newton contributed to the laws of force and gravity \cite{newton1687principia}. These ideas helped lay the foundation for the equations used today to describe projectile motion. Understanding how objects move through the air under gravity is one of the most fundamental concepts in physics. In essence, when air resistance is ignored, an object launched into the air follows a predictable parabolic path determined by its initial speed and launch angle.
 
-To analyze this motion mathematically, we consider the projectile’s velocity as two separate equations: one for vertical motion ($y$) and one for horizontal motion ($x$). Once the ball leaves the launcher, no forces act in the horizontal direction since we ignore air resistance, and the only force acting in the vertical direction is gravity, providing a downward acceleration of $g=\qty{9.81}{\meter\per\second\squared}$ \cite{tipler2004}.
+To analyze this motion mathematically, we consider the projectile’s velocity as two separate equations: one for vertical motion ($y$) and one for horizontal motion ($x$). Once the ball leaves the launcher, no forces act in the horizontal direction since we ignore air resistance, and the only force acting in the vertical direction is gravity, providing a downward acceleration of $g=\qty{9.81}{\meter\per\second\squared}$ \cite{tipler}.
 
-Using basic kinematic equations, we can write expressions for the horizontal and vertical positions of the projectile over time \cite{tipler2004}:
+Using basic kinematic equations, we can write expressions for the horizontal and vertical positions of the projectile over time \cite{tipler}:
 
 \begin{equation}
 x(t) = (v_0 \cos\theta)t,
@@ -122,14 +122,14 @@ y(t) = h_0 + (v_0 \sin\theta)t - \frac{1}{2}gt^2.
 \label{eq:y_pos}
 \end{equation}
 
-By setting the vertical position equal to zero, we can solve for the total time the ball stays in the air \cite{tipler2004}:
+By setting the vertical position equal to zero, we can solve for the total time the ball stays in the air \cite{tipler}:
 
 \begin{equation}
 t = \frac{v_0 \sin\theta + \sqrt{(v_0 \sin\theta)^2 + 2gh}}{g}.
 \label{eq:flight_time}
 \end{equation}
 
-Plugging $t$ into the horizontal position equation gives the general range equation for elevated launch \cite{tipler2004}:
+Plugging $t$ into the horizontal position equation gives the general range equation for elevated launch \cite{tipler}:
 
 
 \begin{equation}
@@ -231,11 +231,11 @@ Using a Shapiro-Wilk Test on the average horizontal ranges residuals reveals a $
 
 \section{Discussion}
 
-The results from \cref{fig:results1,fig:results2} match the expected results for projectile motion when the launch height is not zero. Tartaglia’s claim states that the maximum horizontal range will result from a launch angle of \ang{45} \cite{tipler2004}. Since the cannon was placed on a table that was not level with the floor, our results naturally differ from Tartaglia’s claim that the maximum angle is \ang{45} when the launch and landing heights are the same. In fact, we found that our maximum range of \qty{1.423}{\meter} was achieved at a launch angle of \ang{30}. Another factor of the deviation from the maximum theory of \ang{45} yielding the most range is that each angle changes the height of the cannon from the floor. The height of our cannon ranged from \qty{0.775}{\meter} to \qty{0.887}{\meter}. This extra release height provides additional flight time, shifting the experimental maximum range angle down to approximately \ang{30}.
+The results from \cref{fig:results1,fig:results2} match the expected results for projectile motion when the launch height is not zero. Tartaglia’s claim states that the maximum horizontal range will result from a launch angle of \ang{45} \cite{tipler}. Since the cannon was placed on a table that was not level with the floor, our results naturally differ from Tartaglia’s claim that the maximum angle is \ang{45} when the launch and landing heights are the same. In fact, we found that our maximum range of \qty{1.423}{\meter} was achieved at a launch angle of \ang{30}. Another factor of the deviation from the maximum theory of \ang{45} yielding the most range is that each angle changes the height of the cannon from the floor. The height of our cannon ranged from \qty{0.775}{\meter} to \qty{0.887}{\meter}. This extra release height provides additional flight time, shifting the experimental maximum range angle down to approximately \ang{30}.
 
 Our data supported Galileo’s claim that projectiles travel in a parabolic path and that horizontal and vertical motion can be treated independently when analyzing the entire motion of the projectile. 
 
-Kinematic principles help explain why the angle that produced the largest horizontal range changed from \ang{45}. Launching the marble from a height other than zero increases the time it takes to land because gravity acts over a longer vertical distance. The horizontal range depends on both the horizontal component of velocity, $v_{0x}$, and the time in air \cite{tipler2004}. When the angle is below \ang{45}, the horizontal component of velocity increases but the vertical component ($v_{0y}$) decreases. Therefore, maximum range occurs when the horizontal displacement is maximized and depends on these components.
+Kinematic principles help explain why the angle that produced the largest horizontal range changed from \ang{45}. Launching the marble from a height other than zero increases the time it takes to land because gravity acts over a longer vertical distance. The horizontal range depends on both the horizontal component of velocity, $v_{0x}$, and the time in air \cite{tipler}. When the angle is below \ang{45}, the horizontal component of velocity increases but the vertical component ($v_{0y}$) decreases. Therefore, maximum range occurs when the horizontal displacement is maximized and depends on these components.
 
 Finally, we calculated a low standard deviation across all five trials. This means that the experiment is repeatable. The remaining discrepancies between Tartaglia’s theory and the observed data could be due to minor factors such as differences in launches or measurement errors. 
 
@@ -259,16 +259,16 @@ We thank the Science and Engineering Program at Manalapan High School for allowi
 \bibliography{tartaglia.bib}
 %\begin{thebibliography}{9}
 %
-%\bibitem{tipler2004}
+%\bibitem{tipler}
 %P.~A. Tipler and G.~Mosca, \emph{Physics for Scientists and Engineers}, 5th~ed. W.~H. Freeman, 2004.
 %
-%\bibitem{tartaglia1537}
+%\bibitem{tartaglia1537nova}
 %N. -Tartaglia, \emph{Nova Scientia}, Stephano da Sabio, Venice, 1537. 
 %
-%\bibitem{galileo1638}
+%\bibitem{galilei1638discorsi}
 %G. -Galileo, \emph{Two New Sciences}, Elzevir, Florence, 1638. 
 %
-%\bibitem{newton1687}
+%\bibitem{newton1687principia}
 %I. -Newton, \emph{Mathematical Principles of Natural Philosophy}, Motte, London, 1687.
 %
 %
