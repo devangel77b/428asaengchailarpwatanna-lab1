@@ -187,32 +187,22 @@ The experimental results demonstrate that the horizontal distance peaks at a lau
 %  singlelinecheck=false
 %}
 %\vspace*{\fill}
-\begin{table*}
-\caption{Experimental Data, Calculated Averages, and Standard Deviations}
-\label{tab:lab_data}
-\begin{center} 
-\small 
-\begin{tabular}{ccccccccc} 
-\toprule 
-\textbf{Angle ($^\circ$)} & \textbf{Height (m)} & \textbf{Trial 1 (m)} & \textbf{Trial 2 (m)} & \textbf{Trial 3 (m)} & \textbf{Trial 4 (m)} & \textbf{Trial 5 (m)} & \textbf{Mean (m)} & \textbf{Std. Dev. (m)} \\ 
-\midrule 
-0 & 0.775 & 0.950 & 0.960 & 0.960 & 0.970 & 0.990 & 0.966 & 0.0152 \\ 7.5 & 0.795 & 1.310 & 1.320 & 1.320 & 1.330 & 1.330 & 1.322 & 0.00837 \\ 15 & 0.815 & 1.370 & 1.375 & 1.380 & 1.385 & 1.385 & 1.379 & 0.00652 \\ 22.5 & 0.830 & 1.385 & 1.395 & 1.400 & 1.405 & 1.410 & 1.399 & 0.00962 \\ 30 & 0.840 & 1.405 & 1.410 & 1.425 & 1.435 & 1.440 & 1.423 & 0.0152 \\ 37.5 & 0.850 & 1.400 & 1.410 & 1.420 & 1.430 & 1.435 & 1.419 & 0.0143 \\ 45 & 0.855 & 1.265 & 1.270 & 1.275 & 1.280 & 1.280 & 1.274 & 0.00652 \\ 52.5 & 0.863 & 1.135 & 1.140 & 1.155 & 1.165 & 1.170 & 1.153 & 0.0152 \\ 60 & 0.870 & 1.000 & 1.000 & 1.000 & 1.010 & 1.010 & 1.004 & 0.00548 \\ 67.5 & 0.880 & 0.740 & 0.745 & 0.750 & 0.755 & 0.760 & 0.750 & 0.00791 \\ 75 & 0.880 & 0.540 & 0.545 & 0.545 & 0.550 & 0.550 & 0.546 & 0.00418 \\ 82.5 & 0.885 & 0.285 & 0.290 & 0.290 & 0.295 & 0.295 & 0.291 & 0.00418 \\ 90 & 0.887 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\ 
-\bottomrule 
-\end{tabular} 
-\end{center}
-\end{table*}
+\input{tables/tab1/tab1.tex}
+% tab:lab_data
 
 \begin{figure}
 \begin{center}
-\includegraphics[width=1.1\linewidth]{figures/Desmos Regression of Range compared to Angle, Compared with Tartaglia's Proposal.png}
+\includegraphics[width=\columnwidth]{figures/fig1/Desmos Regression of Range compared to Angle, Compared with Tartaglia's Proposal.png}
 \end{center}
 \caption{Desmos Regression of Range compared to Angle, Compared with Tartaglia's Proposal}
 \label{fig:results1}
 \end{figure}
 
 \Cref{fig:results2} regression for range (found by Desmos) holds the equation $y=2.836\cos\theta(\frac{2.836\sin\theta+\sqrt{(2.836\sin\theta)^2+2gh)}}{g}$, where $\theta$ is the trajectory angle of the marble, and y is the horizontal range achieved, and $g=9.81 m/s^2$ and $h=0.775 m$. We got this data by getting the measurements, putting it into Google Sheets, getting the mean distance for each angle value, then graphing those values on a table on Desmos. 
-\begin{figure}
-\caption{A figure 2 is also referred to in the text but there is no second figure?}
+\begin{figure}\begin{center}
+\includegraphics[width=\columnwidth]{figures/fig2/Screenshot 2026-12-07 204257.png}
+\end{center}
+\caption{A figure 2 is also referred to in the text but there is no second figure given in the original ms. Is this it?}
 \label{fig:results2}
 \end{figure}
 
